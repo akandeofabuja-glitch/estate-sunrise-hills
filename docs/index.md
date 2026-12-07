@@ -118,10 +118,7 @@
 
 <p>Work through the list in order, and do not let enthusiasm for a property push you past a row you have not answered. A good decision is usually a slow one. The estate will still be there next week; the money you pay in haste may not come back as easily.</p>
 
-<div class="more-guides">
-<h2>More guides</h2>
-<p>More from Abraham Adesanya Estate: our estate guides on GitBook and GitLab Pages.</p>
-</div>
+<div class="more-guides"><h2>More guides</h2><p>More from Abraham Adesanya Estate: our estate guide on <a href="https://abraham-adesanya-estate.neocities.org/">Neocities</a>.</p></div>
 
 <p class="note">This page is a research guide, not a listing. The Abraham Adesanya Estate site does not sell property and is not connected to any developer or agency. For the estate-specific details behind the checks above, read the Sunrise Hills Estate guide linked at the top of this page.</p>
 </main>
